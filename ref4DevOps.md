@@ -1,0 +1,8 @@
+- [DevOps专题@developerWorks中国](https://www.ibm.com/developerworks/cn/devops/)
+- [DevOps专题@developerWorks全球](https://www.ibm.com/developerworks/learn/devops/)
+- [DevOps全球社区@developerWorks](https://www.ibm.com/developerworks/community/groups/service/html/communityview?communityUuid=c914709e-8097-4537-92ef-8982fc416138)
+- [DevOps一站式服务@IBM Cloud](https://console.bluemix.net/devops/getting-started)
+- 文章分享
+  - [基于Jazz平台与IBM UrbanCode产品实现实现端到端的DevOps](https://www.ibm.com/developerworks/cn/rational/1409_shijin_jazzdevops/index.html)
+  - [利用 IBM UrbanCode Deploy with Patterns 实现程序到云环境的持续交付](https://www.ibm.com/developerworks/cn/rational/1501_shijin_ucrwp/index.html)
+  - [基于 Bluemix 开发云实现一站式的 DevOps](https://www.ibm.com/developerworks/cn/cloud/library/1506_shijin_bmdevops/index.html)
